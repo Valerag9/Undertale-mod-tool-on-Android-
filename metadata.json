@@ -1,0 +1,6 @@
+{
+  "name": "UnderMod",
+  "description": "Android port of UndertaleModTool for inspecting, editing, disassembling, and repacking GameMaker data.win files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">UnderMod</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_subtitle">Моддинг и разбор файлов GameMaker (data.win, game.droid, game.unx, game.ios)</string>
+    <string name="action_open_data_win">Открыть data.win / game.droid</string>
+    <string name="action_open_demo_sandbox">Создать тестовый data.win (Демо)</string>
+    <string name="welcome_hint_saf">Безопасный доступ через системный проводник Android — без лишних разрешений</string>
+    <string name="feature_chunks_title">Чанки FORM / IFF</string>
+    <string name="feature_chunks_desc">GEN8, STRG, SPRT, TXTR, TPAG, SOND, AUDO, CODE, OBJT, ROOM</string>
+    <string name="feature_gml_title">Декомпилятор GML</string>
+    <string name="feature_gml_desc">Дизассемблер байт-кода VM v14–v17+, GML и HEX-дамп</string>
+    <string name="feature_assets_title">Редактор ресурсов</string>
+    <string name="feature_assets_desc">Спрайты, текстурные атласы, комнаты, звуки и строки</string>
+    <string name="feature_scripts_title">Скрипты моддинга</string>
+    <string name="feature_scripts_desc">Debug Mode, патчи FPS, поиск/замена и экспорт</string>
+
+    <!-- Navigation -->
+    <string name="nav_overview">Обзор</string>
+    <string name="nav_assets">Ресурсы</string>
+    <string name="nav_code">Код</string>
+    <string name="nav_scripts">Скрипты</string>
+
+    <!-- Top Bar & Actions -->
+    <string name="action_save_export">Сохранить data.win</string>
+    <string name="action_open_other">Открыть другой файл</string>
+    <string name="action_close_project">Закрыть проект</string>
+    <string name="action_back">Назад</string>
+    <string name="action_copy">Копировать</string>
+    <string name="action_apply">Применить</string>
+    <string name="action_export_png">Экспорт PNG</string>
+    <string name="action_replace_png">Заменить PNG</string>
+    <string name="action_export_audio">Экспорт аудио</string>
+    <string name="badge_modified">Изменено</string>
+    <string name="badge_demo">Демо</string>
+
+    <!-- Overview & Chunks -->
+    <string name="section_general_info">Общие параметры (GEN8)</string>
+    <string name="section_chunk_map">Структура чанков FORM</string>
+    <string name="field_display_name">Отображаемое имя</string>
+    <string name="field_game_name">Внутреннее имя</string>
+    <string name="field_filename">Имя файла</string>
+    <string name="field_window_width">Ширина окна</string>
+    <string name="field_window_height">Высота окна</string>
+    <string name="field_fps">FPS (кадры/сек)</string>
+    <string name="field_debug_mode">Режим отладки (Debug Mode)</string>
+    <string name="field_bytecode_ver">Версия байт-кода</string>
+    <string name="hint_tap_chunk_hex">Нажмите на любой чанк для HEX-просмотра</string>
+
+    <!-- Assets -->
+    <string name="search_assets_placeholder">Поиск по имени или содержимому…</string>
+    <string name="cat_sprites">Спрайты</string>
+    <string name="cat_textures">Текстуры</string>
+    <string name="cat_strings">Строки</string>
+    <string name="cat_sounds">Звуки</string>
+    <string name="cat_objects">Объекты</string>
+    <string name="cat_rooms">Комнаты</string>
+    <string name="cat_fonts">Шрифты</string>
+    <string name="cat_backgrounds">Фоны</string>
+    <string name="empty_category">В этом разделе пока нет элементов</string>
+
+    <!-- Code -->
+    <string name="tab_code_entries">Блоки CODE</string>
+    <string name="tab_scripts_scpt">Скрипты SCPT</string>
+    <string name="tab_variables_vari">Переменные VARI</string>
+    <string name="tab_functions_func">Функции FUNC</string>
+    <string name="mode_gml">GML</string>
+    <string name="mode_asm">Байт-код</string>
+    <string name="mode_hex">HEX</string>
+
+    <!-- Scripts -->
+    <string name="section_builtin_scripts">Встроенные скрипты моддинга</string>
+    <string name="section_script_console">Консоль выполнения</string>
+    <string name="action_clear_console">Очистить</string>
+    <string name="action_run">Запустить</string>
+    <string name="label_find_text">Найти текст</string>
+    <string name="label_replace_text">Заменить на</string>
+    <string name="label_target_fps">Целевой FPS</string>
+</resources>
